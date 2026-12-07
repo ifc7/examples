@@ -23,7 +23,7 @@ paths:
               properties:
                 trackingNumber: { type: string }
                 carrier:
-                  $ref: 'ifc7.dev/i/quickship-inc/schemas#/$defs/Carrier'
+                  $ref: 'schemas.json#/$defs/Carrier'
                 origin:
                   $ref: 'schemas.json#/$defs/Address'
                 destination:
